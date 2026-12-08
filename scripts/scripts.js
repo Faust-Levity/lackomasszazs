@@ -47,6 +47,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   loadAnalytics();
 
+  window.alert("A feltüntetett árak 2027. január 1-jétől érvényesek.");
+
   const cookieBanner = document.getElementById("cookie-banner");
   const acceptCookiesButton = document.getElementById("accept-cookies");
 
